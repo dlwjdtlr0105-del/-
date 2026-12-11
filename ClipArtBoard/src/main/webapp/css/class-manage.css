@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+body{
+	font-family: Arial, sans-serif;
+	max-width: 900px;
+	margin: 40px auto;
+	padding: 0 20px;
+}
+
+h1{
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+.class-table{
+	width: 100%;
+	border-collapse: collapse; /* 인전합 셀의 테두리를 하나로 합침 */
+	margin-top: 20px;
+}
+
+.class-table th, .class-table td{ 
+	padding: 12px;
+	border: 1px solid #ddd;
+	text-align: center;
+}
+
+.class-table th{
+	background-color: #f1f5f9;
+}
+
+.class-table tbody tr:hover{ /* tbody: 실제 데이터가 들어가는 본문 영역, tbody 안에 tr에 마우스를 올린다는 뜻*/
+	background-color: #f8fafc;
+}
+
+.table-actions{
+	display: flex;
+	justify-content: center; /* 자식 요소를 가운데로 */
+	align-items: center;
+	gap: 10px;
+}
+
+.table-actions form{
+	margin: 0;
+}
+
+.edit-button, .delete-button{
+	padding: 8px 14px;
+	border: none;
+	border-radius: 6px;
+	color: white;
+	font-size: 14px;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.edit-button{
+	background-color: #2563eb;
+}
+
+.delete-button{
+	background-color: #dc2626;
+}
+
+.error-message{
+	color: #dc2626;
+	text-align: center;
+}
+
+.back-link{
+	text-align: center;
+	margin-top: 20px;
+}
+
+.back-link a{
+	color: #2563eb;
+	text-decoration: none;
+}
+
+.back-link a:hover{
+	text-decoration: underline;
+}

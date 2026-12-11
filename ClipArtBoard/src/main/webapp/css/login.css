@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-form {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #1d4ed8;
+}
+
+.signup-link,
+.back-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.signup-link a,
+.back-link a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.signup-link a:hover,
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    color: #dc2626;
+    text-align: center;
+    margin-bottom: 20px;
+}

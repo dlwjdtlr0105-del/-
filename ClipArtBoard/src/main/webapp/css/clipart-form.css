@@ -1,0 +1,83 @@
+@charset "UTF-8";
+
+body{
+	font-family: Arial, sans-serif;
+	max-width: 700px;
+	margin: 40px auto;
+	padding: 0 20px;
+}
+
+h1{
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+.clipart-form{
+	border: 1px solid #ddd;
+	border-radius: 10px;
+	padding: 30px;
+}
+
+.form-group{
+	margin-bottom: 20px;
+}
+
+.form-group label{
+	display: block; /* 기본적으로 inline > 여러 요소가 한 줄에 올 수 있음, block은 하나가 한 줄*/
+	margin-bottom: 8px;
+	font-weight: bold;
+}
+
+.form-group input, .form-group select{
+	box-sizing: border-box; /* 지정한 너비 안에 padding과 border까지 포함함. 부모 너비에 정확히 맞추기 */
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 16px;
+}
+
+.submit-button{
+	display:block;
+	width: 100%;
+	padding: 12px;
+	background-color: #2563eb;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	font-size: 16px;
+	cursor: pointer;
+	box-sizing: border-box;
+}
+
+.submit-button:hover{
+	background-color: #1d4ed8;
+}
+
+.back-link{
+	text-align: center;
+	margin-top: 20px;
+}
+
+.back-link a{
+	color: #2563eb;
+	text-decoration: none;
+}
+
+.back-link a:hover{
+	text-decoration: underline;
+}
+
+.current-image{
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+.current-image img{
+	display: block;
+	max-width: 300px;
+	width: 100%;
+	max-height: 250px;
+	object-fit: contain;
+	margin: 0 auto;
+}
